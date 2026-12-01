@@ -6,7 +6,7 @@
 
 Base Specification
 
-Effective Aug. 6, 2026
+Effective Nov. 30, 2026
 
 Author: Tao Ren, Tian Fang and Xu Wang, Meta  
 Author: Ying Xie and Guohan Lu, Microsoft  
@@ -176,11 +176,11 @@ Author: Yiyuan Huang and Zhiping Yao, Alibaba
 
 # 1. Version History
 
-| Date           | Version #   | Author                                       | Description                                        |
+| Date           | Version #   | Author                                       | Description                                                                            |
 |----------------|-------------|----------------------------------------------|----------------------------------------------------|
-| 06 AUG 26      | 0.7.0       | Meta, Microsoft, Alibaba                     | Initial release                                    |
-| 27 OCT 26      | 0.8.0       | Meta, Microsoft, Alibaba; OSPA Working Group | Incorporated feedback from partners and OCP review |
-|                |             |                                              |                                                    |
+| 06 AUG 26      | 0.7.0       | Meta, Microsoft, Alibaba                     | Initial release                                                                        |
+| 30 NOV 26      | 0.8.0       | Meta, Microsoft, Alibaba; OSPA Working Group | Incorporated feedback from partners and OCP review; approved by OCP Steering Committee |
+|                |             |                                              |                                                                                        |
 
 # 2. License
 
